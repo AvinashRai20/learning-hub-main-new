@@ -1,0 +1,108 @@
+:root {
+  /* Light Theme */
+  --bg-light: #ffffff;
+  --text-light: #1a1a1a;
+  --primary-light: #2563eb;
+  --secondary-light: #f3f4f6;
+  --accent-light: #3b82f6;
+
+  /* Dark Theme */
+  --bg-dark: #0f172a;
+  --text-dark: #f8fafc;
+  --primary-dark: #a855f7;
+  --secondary-dark: #1e293b;
+  --accent-dark: #c084fc;
+
+  /* Mix Theme (Granite Blue & Paper Soft) */
+  --bg-mix: #1e293b;
+  --card-mix: #334155;
+  --text-mix: #f1f5f9;
+  --primary-mix: #6366f1;
+  --secondary-mix: #475569;
+  --accent-mix: #818cf8;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Theme Classes */
+.theme-light {
+  background-color: var(--bg-light);
+  color: var(--text-light);
+}
+.theme-light .card { background: white; border: 1px solid #e5e7eb; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); }
+.theme-light .btn-primary { background: var(--primary-light); color: white; }
+
+.theme-dark {
+  background-color: var(--bg-dark);
+  color: var(--text-dark);
+}
+.theme-dark .card { background: var(--secondary-dark); border: 1px solid #334155; }
+.theme-dark .btn-primary { background: var(--primary-dark); color: white; }
+
+.theme-mix {
+  background-color: #1e293b; /* Granite Blue */
+  color: #f1f5f9;
+}
+.theme-mix .card { 
+  background: #334155; 
+  border: 1px solid #475569; 
+  border-radius: 16px; 
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+}
+.theme-mix .btn-primary { 
+  background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%); 
+  color: white; 
+}
+.theme-mix input {
+  background: #1e293b;
+  border: 1px solid #334155;
+  color: white;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-scroll {
+  display: flex;
+  width: max-content;
+  animation: scroll 30s linear infinite;
+}
+
+.animate-scroll:hover {
+  animation-play-state: paused;
+}
+
+/* Global Styles */
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sticky-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  transition: all 0.3s ease;
+}
+
+.btn {
+  padding: 0.5rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  border: none;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
