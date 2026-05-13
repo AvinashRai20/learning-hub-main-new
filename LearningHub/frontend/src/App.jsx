@@ -10,6 +10,7 @@ import CourseDetail from './pages/CourseDetail';
 import SemesterDetail from './pages/SemesterDetail';
 import SubjectPage from './pages/SubjectPage';
 import SearchPage from './pages/SearchPage';
+import About from './pages/About';
 import { ThemeProvider } from './context/ThemeContext';
 
 // Modern UX: Always scroll to top on route change
@@ -39,6 +40,7 @@ function App() {
               <Route path="/login" element={<Login />} />
               <Route path="/signup" element={<Signup />} />
               <Route path="/search" element={<SearchPage />} />
+              <Route path="/about" element={<About />} />
               
               <Route path="/dashboard" element={
                 <ProtectedRoute>

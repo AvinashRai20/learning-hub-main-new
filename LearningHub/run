@@ -1,0 +1,90 @@
+# ============================================================
+#   Learning Hub — Kaise Run Karna Hai (Step by Step)
+# ============================================================
+
+Yeh project 3 parts mein bana hai. Teeno ko alag alag
+terminal mein run karna padta hai:
+
+  Part          | Technology      | Port
+  --------------|-----------------|---------------------
+  Backend       | Python (Flask)  | http://localhost:5000
+  Frontend      | React (Vite)    | http://localhost:5173
+  Admin Panel   | React (Vite)    | http://localhost:5174
+
+
+# ============================================================
+# Prerequisites (Pehle yeh install hone chahiye)
+# ============================================================
+
+Check karo yeh installed hai ya nahi:
+
+  python --version      <- Python 3.8+ chahiye
+  node --version        <- Node.js 16+ chahiye
+  pip --version         <- Python ka package manager
+
+
+# ============================================================
+# STEP 1 — Backend Run Karo (Python / Flask)
+# ============================================================
+
+Terminal 1 kholo aur yeh commands ek ek karke likho:
+
+  cd "c:\Users\ar187\Downloads\learning-hub-main-new\LearningHub\backend"
+
+  # Python packages install karo (sirf pehli baar)
+  pip install -r requirements.txt
+
+  # Server start karo
+  python main.py
+
+Tumhe dikhega:  Running on http://127.0.0.1:5000
+
+
+# ============================================================
+# STEP 2 — Frontend Run Karo (Student Portal)
+# ============================================================
+
+Terminal 2 kholo aur likho:
+
+  cd "c:\Users\ar187\Downloads\learning-hub-main-new\LearningHub\frontend"
+
+  # Packages install karo (sirf pehli baar)
+  npm install
+
+  # Dev server start karo
+ npm install
+
+
+Browser mein khulega:  http://localhost:5173
+
+
+# ============================================================
+# STEP 3 — Admin Panel Run Karo
+# ============================================================
+
+Terminal 3 kholo aur likho:
+
+  cd "c:\Users\ar187\Downloads\learning-hub-main-new\LearningHub\admin-panel"
+
+  # Packages install karo (sirf pehli baar)
+  npm install
+
+  # Dev server start karo
+  npm run dev
+
+Browser mein khulega:  http://localhost:5174
+
+
+# ============================================================
+# Important Notes
+# ============================================================
+
+  - Teeno terminals ek saath khule rehne chahiye.
+    Ek bhi band kiya toh woh part kaam nahi karega.
+
+  - "npm install" sirf PEHLI BAAR karna hai.
+    Uske baad sirf "npm run dev" kafi hai.
+
+  - Backend PEHLE start karo, frontend/admin baad mein.
+
+# ============================================================
